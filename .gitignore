@@ -1,0 +1,7 @@
+.env
+.env.*
+.env.txt
+.playwright-mcp/
+node_modules/
+.next/
+.git_bad/
